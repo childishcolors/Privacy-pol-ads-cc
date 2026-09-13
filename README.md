@@ -1,32 +1,38 @@
-Privacy Policy
-Effective Date: May 13, 2026
+# Privacy Policy
 
-The app ("we," "us," or "our") operates the application (the "Service"). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.
+**Effective Date: May 13, 2026**
 
-Information Collection and Use
-We do not require any user account or registration to use the Service. We do not collect any personal information that can directly identify you (such as your name, email address, or phone number).
+This Privacy Policy explains how the app ("we," "us," or "our") handles information when you use our application (the "Service").
 
-Data Stored Locally
-The Service allows you to take notes and view calculation history. This data is stored locally on your device only. We do not have access to your notes, history, or any other content you create within the app.
+## Information Collection and Use
 
-In-App Purchases and Subscriptions
-We offer auto-renewable subscription services within the app. All payment processing for subscriptions is handled directly through Apple's App Store or Google Play Store. We do not collect or store your financial information or payment card details on our servers.
+We do not require an account or registration to use the Service. We do not directly collect, store, or process personal information such as your name, email address, phone number, or physical location.
 
-To validate your subscription status, manage active entitlements, and prevent fraud, we use a third-party service provider called RevenueCat. RevenueCat processes anonymous app user identifiers and purchase history metadata (such as transaction IDs and subscription start/expiration dates). For more information on RevenueCat's data practices, please review the RevenueCat Privacy Policy.
+## Data Stored Locally
 
-Data Retention
-Because we do not collect personal data directly on our own servers, we do not retain any of your personal information. Any data you create (notes, history) remains on your device until you delete the app or clear the app's cache. Anonymous subscription records are stored via RevenueCat to verify active purchases.
+The Service allows you to take notes and view calculation history. This information is stored locally on your device only. We do not have access to your notes, calculation history, or other content you create within the app.
 
-Children's Privacy
-Our Service does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from anyone under the age of 13.
+## In-App Purchases and Subscriptions
 
-Security of Data
-The security of your data is important to us. While we do not store your personal data on our servers, we encourage you to use the built-in security features of your mobile device (such as passcodes or biometric locks) to protect the data stored locally within the app.
+The Service offers auto-renewable subscriptions through Apple In-App Purchases.
 
-Changes to This Privacy Policy
-We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Effective Date" at the top.  
+All payment transactions are processed by Apple through the App Store. We do not collect or store your payment card information or other financial information.
 
-Contact Us
-If you have any questions about this Privacy Policy, please contact us:  
+We use RevenueCat solely to manage and verify subscription status and entitlements. RevenueCat may process limited anonymous purchase and subscription information required to determine whether a subscription is active. We do not use RevenueCat for analytics, advertising, tracking, or collecting personal information.
 
-By Email: childishcolors@gmail.com
+For more information about how RevenueCat handles information, please review the RevenueCat Privacy Policy.
+
+## Data Retention
+
+We do not operate servers that store your personal information or the content you create within the app.
+
+Notes and calculation history remain stored locally on your device and can be removed by deleting the app or clearing its local data.
+
+Limited subscription-related information may be retained by RevenueCat as necessary to manage and verify subscription status.
+
+## Children's Privacy
+
+The Service is not directed toward children under the age of 13, and we do not knowingly collect personal information from children under 13.
+
+## Sec
+
